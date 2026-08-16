@@ -3,33 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello World</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            display: flex;
-            height: 100vh;
-            margin: 0;
-            justify-content: center;
-            align-items: center;
-            background-color: #f0f0f0;
-        }
-        .container {
-            text-align: center;
-            padding: 2rem;
-            background-color: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #333;
-        }
-    </style>
+    <title>Quick Notes</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <h1>Hello World!</h1>
-        <p>This is a simple webpage created by Hermes Agent.</p>
+        <header>
+            <h1>Quick Notes</h1>
+            <button id="new-note-btn" class="fab" aria-label="New note">+</button>
+        </header>
+        <main id="notes-container"></main>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
